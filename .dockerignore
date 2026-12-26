@@ -1,2 +1,6 @@
 .env
 .env.*
+
+# Git, secrets and local database dumps
+.git
+dump.rdb
